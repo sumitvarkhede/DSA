@@ -1,7 +1,6 @@
 class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
-        int unique =0;
         for(int i =0;i< arr.size();i++){
             int count =0;
             for(int j =0;j< arr.size();j++){
@@ -11,11 +10,11 @@ public:
             }
         
         if(count ==1){
-            unique++;
+            k--;
         }
         
         
-        if(unique ==k){
+        if(k==0){
             return arr[i];
         
         }
